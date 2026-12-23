@@ -1,0 +1,9 @@
+{
+  "label": "Онбординг",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "slug": "/onboarding",
+    "description": "Всё, что нужно новичку: первый день, доступы, инструменты."
+  }
+}
