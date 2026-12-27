@@ -1,23 +1,117 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
+/* Главная страница базы знаний. Только токены --skr-* / --ifm-*
+   (dev/rules/01-style-guide.md §9). Аскетичный стиль, без декора. */
 
 .heroBanner {
-  padding: 4rem 0;
+  padding: 4rem 0 3rem;
   text-align: center;
-  position: relative;
-  overflow: hidden;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.heroTitle {
+  color: var(--ifm-heading-color);
+  font-size: 2.6rem;
 }
 
-.buttons {
+.heroSubtitle {
+  color: var(--ifm-font-color-base);
+  font-size: 1.2rem;
+  margin: 0.5rem auto 1.8rem;
+  max-width: 34rem;
+}
+
+.heroButtons {
   display: flex;
-  align-items: center;
+  gap: 0.8rem;
   justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Псевдо-строка поиска: по клику фокусирует поиск в навбаре */
+.searchBox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.8rem auto 0;
+  width: min(24rem, 100%);
+  padding: 0.55rem 0.9rem;
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-card-border-radius);
+  box-shadow: var(--ifm-global-shadow-lw);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.searchBox:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+.searchBoxText {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.searchBoxKbd {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.searchBoxKbd kbd {
+  padding: 0.1rem 0.4rem;
+  background: var(--ifm-background-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 4px;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8rem;
+}
+
+/* Карточка машины */
+.machineCard {
+  margin: 2.5rem auto 4rem;
+  padding: 2rem;
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-left: 4px solid var(--skr-teal);
+  border-radius: var(--ifm-card-border-radius);
+  box-shadow: var(--ifm-global-shadow-lw);
+}
+
+.machineCardTitle {
+  margin-bottom: 0.2rem;
+}
+
+.machineCardNote {
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 1.6rem;
+}
+
+.machineCardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.6rem;
+}
+
+.machineColumnTitle {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ifm-color-primary);
+}
+
+.machineLinkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.machineLinkList li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-100);
+}
+
+.machineLinkList a {
+  color: var(--ifm-heading-color);
+  font-weight: var(--ifm-font-weight-bold);
 }

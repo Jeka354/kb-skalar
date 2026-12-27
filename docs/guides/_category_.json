@@ -1,9 +1,0 @@
-{
-  "label": "Методички",
-  "position": 2,
-  "link": {
-    "type": "generated-index",
-    "slug": "/guides",
-    "description": "Пошаговые инструкции: как выполнять типовые задачи."
-  }
-}

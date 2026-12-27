@@ -1,43 +1,19 @@
-# Website
+# База знаний МХД.О
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Внешняя база знаний по машине **МХД.О** (Скала^р): инструкции и справочные сведения для заказчиков и технической поддержки. Платформа — Docusaurus 3 (TypeScript), Node ≥ 20 LTS, npm. Репозиторий — внутренний GitLab, публикация наружу отдельным контуром.
 
-## Installation
+## Структура
 
-```bash
-npm install
-```
+- **Инструкции** (`docs/`, маршрут `/mxd-o`) — «Базовая диагностика» и «Решение проблем».
+- **Справочные сведения** (`reference/`, маршрут `/reference`) — «Мониторинг и диагностика», «Глоссарий», «ЧаВо».
+- Новая машина = новый docs-инстанс без переделки архитектуры (правила в `dev/rules/00-stack.md`).
 
-**Note**: feel free to use the package manager of your choice.
-
-## Local Development
+## Работа с репозиторием
 
 ```bash
-npm run start
+npm install        # установка зависимостей
+npm start          # локальная разработка
+npm run build      # production-сборка — обязательна перед коммитом
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Правила оформления статей, структура разделов и чек-лист — в `dev/rules/` и `dev/checklists/`; инструкции Claude Code — в `CLAUDE.md`. Сборка проекта с нуля — `README-СБОРКА-С-НУЛЯ.md`, техническое задание — `ТЗ-База-знаний-МХД.О.md`.

@@ -1,9 +1,0 @@
-{
-  "label": "Регламенты",
-  "position": 3,
-  "link": {
-    "type": "generated-index",
-    "slug": "/regulations",
-    "description": "Правила и порядок действий: кто, что и в какие сроки делает."
-  }
-}
