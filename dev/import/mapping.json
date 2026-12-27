@@ -1,0 +1,549 @@
+{
+  "version": "X.Y (уточнить)",
+  "machine": "mxd-o",
+  "entries": [
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Конфигурации Nginx и Haproxy.md",
+      "dst": "reference/monitoring/konfiguracii-nginx-i-haproxy.md",
+      "title": "Конфигурации Nginx и Haproxy",
+      "tags": [
+        "reference"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Метрики, пороги и алерты/copy_ МХД.О Граничные значения метрик и оповещения по ним в Визион.md",
+      "dst": "reference/monitoring/metriki-alerty/granichnye-znacheniya-metrik-vizion.md",
+      "title": "Граничные значения метрик и оповещения в Визион",
+      "tags": [
+        "reference"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Метрики, пороги и алерты/copy_ Таблица алертов мониторинга Визион.md",
+      "split": [
+        {
+          "sections": [
+            "1"
+          ],
+          "dst": "reference/monitoring/metriki-alerty/obshhie-alerty-viziona.md",
+          "title": "Общие для всех серверов алерты Визион",
+          "description": "Таблица алертов мониторинга Визион, общих для всех серверов: условия срабатывания, сценарии воспроизведения, влияние на работу ПАК.",
+          "tags": [
+            "reference"
+          ],
+          "position": 20
+        },
+        {
+          "sections": [
+            "2"
+          ],
+          "dst": "reference/monitoring/metriki-alerty/alerty-viziona-mhd-o.md",
+          "title": "Алерты Визион, специфичные для МХД.О",
+          "description": "Таблица алертов мониторинга Визион, специфичных для МХД.О: условия срабатывания, сценарии воспроизведения, влияние на работу ПАК.",
+          "tags": [
+            "reference"
+          ],
+          "position": 30
+        }
+      ]
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Статусы и состояния служб/copy_ Коды состояний продукта Кибер Хранилище.md",
+      "dst": "reference/monitoring/statusy-sluzhb/kody-sostoyanij-produkta.md",
+      "title": "Коды состояний продукта Кибер Хранилище",
+      "tags": [
+        "reference"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Статусы и состояния служб/Кластер Vstorage_ основные параметры.md",
+      "dst": "reference/monitoring/statusy-sluzhb/klaster-vstorage-parametry.md",
+      "title": "Кластер Vstorage: основные параметры",
+      "tags": [
+        "reference"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Статусы и состояния служб/Статусы и флаги сервиса фрагментов (CS).md",
+      "dst": "reference/monitoring/statusy-sluzhb/statusy-i-flagi-cs.md",
+      "title": "Статусы и флаги сервиса фрагментов (CS)",
+      "description": "Статусы сервиса фрагментов (CS), возможные причины их назначения и флаги, отображаемые в интерфейсе управления кластером SDS.",
+      "tags": [
+        "reference"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Структуры и форматы логов/copy_ Логгирование.md",
+      "dst": "reference/monitoring/struktury-logov/logirovanie.md",
+      "title": "Логгирование",
+      "tags": [
+        "reference"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Структуры и форматы логов/copy_ Структура лог файлов nginx и haproxy.md",
+      "dst": "reference/monitoring/struktury-logov/struktura-logov-nginx-haproxy.md",
+      "title": "Структура лог-файлов nginx и haproxy",
+      "tags": [
+        "reference"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/reference/Мониторинг и диагностика/Структуры и форматы логов/copy_ Структура логов сервисов Спектр.S3.md",
+      "dst": "reference/monitoring/struktury-logov/struktura-logov-spektr-s3.md",
+      "title": "Структура логов сервисов Спектр.S3",
+      "tags": [
+        "reference"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Copy of МХД.О Матрица инцидентов.md",
+      "dst": "docs/base-diagnostika/matrica-incidentov-mhd-o.md",
+      "title": "Матрица инцидентов МХД.О",
+      "tags": [
+        "reference"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/copy_ Базовая диагностика МХД.О.md",
+      "split": [
+        {
+          "sections": [
+            "1"
+          ],
+          "dst": "docs/base-diagnostika/diagnostika-seti.md",
+          "title": "Диагностика сети",
+          "tags": [
+            "how-to"
+          ],
+          "position": 20
+        },
+        {
+          "sections": [
+            "2"
+          ],
+          "dst": "docs/base-diagnostika/diagnostika-diskovoj-podsistemy.md",
+          "title": "Диагностика дисковой подсистемы",
+          "tags": [
+            "how-to"
+          ],
+          "position": 30
+        },
+        {
+          "sections": [
+            "3"
+          ],
+          "dst": "docs/base-diagnostika/diagnostika-klastera-hraneniya.md",
+          "title": "Диагностика кластера хранения",
+          "tags": [
+            "how-to"
+          ],
+          "position": 40
+        },
+        {
+          "sections": [
+            "4"
+          ],
+          "dst": "docs/base-diagnostika/diagnostika-servisov-s3.md",
+          "title": "Диагностика сервисов S3",
+          "tags": [
+            "how-to"
+          ],
+          "position": 50
+        },
+        {
+          "sections": [
+            "5",
+            "6"
+          ],
+          "dst": "docs/base-diagnostika/diagnostika-vysokoj-dostupnosti.md",
+          "title": "Диагностика высокой доступности серверов МХД.О",
+          "description": "Проверка высокой доступности: роль MDS и сервис Shaman на серверах хранения, кластер СУБД и keepalived на узлах балансировки.",
+          "tags": [
+            "how-to"
+          ],
+          "position": 60
+        },
+        {
+          "sections": [
+            "7"
+          ],
+          "dst": "docs/base-diagnostika/logi-komponentov-pak.md",
+          "title": "Работа с логами компонентов ПАК",
+          "tags": [
+            "how-to"
+          ],
+          "position": 70
+        }
+      ]
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/copy_ Базовая диагностика кластера Хранения и S3.md",
+      "split": [
+        {
+          "sections": [
+            "1",
+            "7"
+          ],
+          "dst": "docs/base-diagnostika/sistemnye-utility-klastera-s3.md",
+          "title": "Системные утилиты кластера S3 и режим обслуживания",
+          "description": "Работа с системными утилитами кластера S3 и перевод в режим обслуживания сервиса CS и узла кластера S3.",
+          "tags": [
+            "how-to"
+          ],
+          "position": 80
+        },
+        {
+          "sections": [
+            "2",
+            "3",
+            "4"
+          ],
+          "dst": "docs/base-diagnostika/zhurnal-sobytij-i-sistemnye-sluzhby.md",
+          "title": "Проверка журнала событий, системных служб и логов кластера S3",
+          "description": "Работа с журналом событий кластера, проверка системных служб серверов «Хранилище» и «Шлюз S3», файлы логов сервисов.",
+          "tags": [
+            "how-to"
+          ],
+          "position": 90
+        },
+        {
+          "sections": [
+            "5",
+            "6"
+          ],
+          "dst": "docs/reshenie-problem/vstorage/vosstanovlenie-cs-mds.md",
+          "title": "Восстановление сервисов CS и MDS после сбоя ввода-вывода",
+          "description": "Восстановление сервиса фрагментов (CS) и сервиса метаданных (MDS) после сбоя ввода-вывода.",
+          "tags": [
+            "troubleshooting"
+          ],
+          "position": 60
+        },
+        {
+          "sections": [
+            "8"
+          ],
+          "dst": "docs/reshenie-problem/ostor-s3/prinuditelnoe-udalenie-tenanta-s3.md",
+          "title": "Принудительное удаление тенанта S3",
+          "description": "Завершение удаления тенанта S3, если процесс удаления не завершился полностью (статус REMOVING в конфигурации).",
+          "tags": [
+            "troubleshooting"
+          ],
+          "position": 50
+        },
+        {
+          "sections": [
+            "9",
+            "10"
+          ],
+          "dst": "docs/base-diagnostika/osobennosti-servisa-acc-i-sbd.md",
+          "title": "Особенности работы сервиса ACC и системной базы данных",
+          "tags": [
+            "how-to"
+          ],
+          "position": 100
+        },
+        {
+          "sections": [
+            "11"
+          ],
+          "dst": "docs/base-diagnostika/primery-nerabotayushhego-klastera.md",
+          "title": "Примеры неработающего кластера",
+          "tags": [
+            "how-to"
+          ],
+          "position": 110
+        }
+      ]
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/copy_ Трассировка клиентского запроса S3 и настройка логирования для трассировки.md",
+      "dst": "docs/base-diagnostika/trassirovka-zaprosa-s3-i-logirovanie.md",
+      "title": "Трассировка клиентского запроса S3 и настройка логирования",
+      "tags": [
+        "how-to"
+      ],
+      "position": 120
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Диагностика TLS и mTLS-сертификатов в Спектр S3.md",
+      "dst": "docs/base-diagnostika/diagnostika-tls-mtls-sertifikatov.md",
+      "title": "Диагностика TLS и mTLS-сертификатов в Спектр S3",
+      "tags": [
+        "how-to"
+      ],
+      "position": 130
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Серверы хранения (WIP)/HA Shaman.md",
+      "dst": "docs/base-diagnostika/servery-hraneniya/ha-shaman.md",
+      "title": "Диагностика HA Shaman",
+      "tags": [
+        "how-to"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Серверы хранения (WIP)/Диагностика Nginx в МХД.О.md",
+      "dst": "docs/base-diagnostika/servery-hraneniya/diagnostika-nginx.md",
+      "title": "Диагностика Nginx в МХД.О",
+      "tags": [
+        "how-to"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Серверы хранения (WIP)/Диагностика s3gateway-ostor-server.md",
+      "dst": "docs/base-diagnostika/servery-hraneniya/diagnostika-s3gateway-ostor-server.md",
+      "title": "Диагностика s3gateway-ostor-server",
+      "tags": [
+        "how-to"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Серверы хранения (WIP)/Кластер Ostor (S3) (WIP).md",
+      "dst": "docs/base-diagnostika/servery-hraneniya/klaster-ostor.md",
+      "title": "Диагностика кластера Ostor (S3)",
+      "tags": [
+        "how-to"
+      ],
+      "position": 40
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/base-diagnostika/Серверы хранения (WIP)/Кластер Ostor (S3) (WIP)/copy_ Просмотр очереди запросов к OS.md",
+      "dst": "docs/base-diagnostika/servery-hraneniya/ochered-zaprosov-k-os.md",
+      "title": "Просмотр очереди запросов к OS",
+      "tags": [
+        "how-to"
+      ],
+      "position": 50
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Vstorage_ решение проблем/copy_ Смена пароля у кластера SDS(vstorage).md",
+      "dst": "docs/reshenie-problem/vstorage/smena-parolya-klastera-sds.md",
+      "title": "Смена пароля кластера SDS (vstorage)",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Vstorage_ решение проблем/copy_ Убедится что в версии Кибер Хранилища7.0 и выше, задействованы больше одной точки монтирования.md",
+      "dst": "docs/reshenie-problem/vstorage/neskolko-tochek-montirovaniya.md",
+      "title": "Проверка нескольких точек монтирования в Кибер Хранилище 7.0+",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Vstorage_ решение проблем/copy_ Уникальные chunk на кластере хранения.md",
+      "dst": "docs/reshenie-problem/vstorage/unikalnye-chunk-na-klastere.md",
+      "title": "Уникальные chunk на кластере хранения",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Vstorage_ решение проблем/Не освобождается место в переполненном кластере хранения после понижения уровня избыточности.md",
+      "dst": "docs/reshenie-problem/vstorage/ne-osvobozhdaetsya-mesto-posle-ponizheniya.md",
+      "title": "Не освобождается место после понижения уровня избыточности",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 40
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Vstorage_ решение проблем/Не работает хранилище vstorage при развертывании нод хранилища S3 для Шлюз S3.md",
+      "dst": "docs/reshenie-problem/vstorage/ne-rabotaet-vstorage-pri-razvertyvanii.md",
+      "title": "Не работает vstorage при развертывании узлов S3 для Шлюза S3",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 50
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Восстановление работоспособности сервиса NS после повреждения системных данных.md",
+      "dst": "docs/reshenie-problem/ostor-s3/vosstanovlenie-ns-posle-povrezhdeniya.md",
+      "title": "Восстановление сервиса NS после повреждения системных данных",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Ошибка _Connection aborted with error Authentication failure due to wrong credentials_.md",
+      "dst": "docs/reshenie-problem/ostor-s3/oshibka-authentication-failure.md",
+      "title": "Ошибка «Connection aborted: Authentication failure due to wrong credentials»",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Переполнение памяти на сервере S3.md",
+      "dst": "docs/reshenie-problem/ostor-s3/perepolnenie-pamyati-server-s3.md",
+      "title": "Переполнение памяти на сервере S3",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Принудительное удаление сервиса S3.md",
+      "dst": "docs/reshenie-problem/ostor-s3/prinuditelnoe-udalenie-servisa-s3.md",
+      "title": "Принудительное удаление сервиса S3",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 40
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Скрипт очистки избыточной конфигурации из lifecycle.md",
+      "dst": "docs/reshenie-problem/ostor-s3/skript-ochistki-lifecycle.md",
+      "title": "Скрипт очистки избыточной конфигурации lifecycle",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 60
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Смена пароля кластера s3(ostor).md",
+      "dst": "docs/reshenie-problem/ostor-s3/smena-parolya-klastera-s3-ostor.md",
+      "title": "Смена пароля кластера s3 (ostor)",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 70
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/Error 24 (Too many open files) в сервисе S3GW.md",
+      "dst": "docs/reshenie-problem/ostor-s3/error-24-s3gw.md",
+      "title": "Ошибка 24 (Too many open files) в сервисе S3GW",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 80
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/copy_ Ошибка георепликации _epoch not found OBJ_REPLICATE_.md",
+      "dst": "docs/reshenie-problem/ostor-s3/oshibka-georeplikacii-epoch-not-found.md",
+      "title": "Ошибка георепликации «epoch not found OBJ_REPLICATE»",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 90
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Ostor _ S3/S3 подключается, но не возвращает список корзин.md",
+      "dst": "docs/reshenie-problem/ostor-s3/s3-bez-spiska-korzin.md",
+      "title": "S3 подключается, но не возвращает список корзин",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 100
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Спектр S3_ решение проблем/copy_ Организация подключения клиента s3 к тенанту в обход Шлюз S3(обходное решение).md",
+      "dst": "docs/reshenie-problem/spektr-s3/podklyuchenie-klienta-v-obhod-shlyuza.md",
+      "title": "Подключение клиента s3 к тенанту в обход Шлюза S3",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Спектр S3_ решение проблем/copy_ Ошибка в модуле S3gateway-control _CreateBucket, exceeded maximum number of attempts, 3_.md",
+      "dst": "docs/reshenie-problem/spektr-s3/oshibka-createbucket-exceeded.md",
+      "title": "Ошибка CreateBucket: exceeded maximum number of attempts, 3",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Спектр S3_ решение проблем/copy_ После авторизации в Шлюзе ошибка _Не удалось создать сессию__Не работает авторизация в Шлюзе после смены токена.md",
+      "dst": "docs/reshenie-problem/spektr-s3/ne-rabotaet-avtorizaciya-posle-smeny-tokena.md",
+      "title": "Не работает авторизация в Шлюзе после смены токена",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Спектр S3_ решение проблем/copy_ Сообщение в UI Спектр.s3 _Сервисы недоступны_.md",
+      "dst": "docs/reshenie-problem/spektr-s3/servisy-nedostupny-v-ui.md",
+      "title": "Сообщение «Сервисы недоступны» в UI Спектр.S3",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 40
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Спектр S3_ решение проблем/copy_ Шлюз S3 1.1.2-4085 + - ошибка в консоли браузера _503 invalid DNS name_ при использовании кастомных сертификатов.md",
+      "dst": "docs/reshenie-problem/spektr-s3/oshibka-503-invalid-dns-name.md",
+      "title": "Ошибка «503 invalid DNS name» при использовании кастомных сертификатов",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 50
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Сеть и DNS/copy_ Сетевые аномалии.md",
+      "dst": "docs/reshenie-problem/set-dns/setevye-anomalii.md",
+      "title": "Диагностика сетевых аномалий",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Типичные ошибки TLS_mTLS в МХД.О/Ошибки mTLS-аутентификации между клиентом и тенантом МХД.О.md",
+      "dst": "docs/reshenie-problem/tls-mtls/oshibki-mtls-klient-tenant.md",
+      "title": "Ошибки mTLS-аутентификации между клиентом и тенантом",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 10
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Типичные ошибки TLS_mTLS в МХД.О/Ошибки TLS-конфигурации s3gateway в МХД.О.md",
+      "dst": "docs/reshenie-problem/tls-mtls/oshibki-tls-s3gateway.md",
+      "title": "Ошибки TLS-конфигурации s3gateway",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 20
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Типичные ошибки TLS_mTLS в МХД.О/Ошибки TLS-сертификатов веб-панели МХД.О.md",
+      "dst": "docs/reshenie-problem/tls-mtls/oshibki-tls-veb-paneli.md",
+      "title": "Ошибки TLS-сертификатов веб-панели",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 30
+    },
+    {
+      "src": "confluence-export/instructions/Диагностика и устранение проблем/reshenie-problem/Типичные ошибки TLS_mTLS в МХД.О/Ошибки проверки серверного TLS-сертификата в МХД.О.md",
+      "dst": "docs/reshenie-problem/tls-mtls/oshibki-proverki-servernogo-sertifikata.md",
+      "title": "Ошибки проверки серверного TLS-сертификата",
+      "tags": [
+        "troubleshooting"
+      ],
+      "position": 40
+    }
+  ]
+}

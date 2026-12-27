@@ -20,6 +20,5 @@ yarn-debug.log*
 yarn-error.log*
 
 # Исходные материалы переноса (экспорт Confluence и пакет v2) — в git не попадают
-🛠️ИНСТРУКЦИИ/
-📖СПРАВОЧНЫЕ СВЕДЕНИЯ/
+confluence-export/
 kb-mxd-o-pack-v2.zip
