@@ -1,0 +1,62 @@
+# CI: сборка сайта + экспорт статей в PDF/DOCX (чертёж для GitLab)
+# Задачи: 1) сборка Docusaurus; 2) pandoc-экспорт статей с брендовыми стилями.
+# Параметры pandoc-шаблона (reference.docx/latex) уточнить на реальном контенте.
+
+stages:
+  - build
+  - pdf
+
+build_site:
+  stage: build
+  image: node:22
+  script:
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - build/
+    expire_in: 1 week
+  rules:
+    - if: $CI_COMMIT_BRANCH
+
+# Экспорт статей в PDF и DOCX из Markdown-исходников.
+# Требования к стилям задаются файлами:
+#   dev/export/reference.docx  — стили DOCX (шрифт TT Hoves, цвета, заголовки)
+#   dev/export/latex-header.tex — preamble для PDF (шрифты с кириллицей, палитра)
+export_pdf:
+  stage: pdf
+  image: pandoc/latex:3
+  script:
+    - mkdir -p export
+    # Одна статья:
+    #   pandoc docs/reshenie-problem/ustranenie-split-brain.md
+    #     -o export/ustranenie-split-brain.pdf
+    #     --from gfm --toc --toc-depth=3 -V lang=ru
+    #     --pdf-engine=xelatex -H dev/export/latex-header.tex
+    # Каталог (одна книга из подраздела):
+    #   pandoc dev/export/catalog-reshenie-problem.md -o export/catalog.pdf ...
+    - |
+      for f in $(find docs reference -name '*.md'); do
+        out="export/$(echo $f | sed 's|.*/||; s|\.md$||').pdf"
+        pandoc "$f" -o "$out" --from gfm --toc --toc-depth=3 -V lang=ru \
+          --pdf-engine=xelatex -H dev/export/latex-header.tex || true
+        pandoc "$f" -o "export/$(echo $f | sed 's|.*/||; s|\.md$||').docx" \
+          --from gfm --toc --toc-depth=3 \
+          --reference-doc=dev/export/reference.docx || true
+      done
+  artifacts:
+    paths:
+      - export/
+    expire_in: 1 month
+  rules:
+    - if: $CI_COMMIT_BRANCH
+      changes:
+        - docs/**/*.md
+        - reference/**/*.md
+        - dev/export/**
+
+# Переменные для будущего авто-деплоя наружу (подставить свои):
+# deploy_external:
+#   stage: deploy
+#   script:
+#     - rsync -az --delete build/ deployer@$EXTERNAL_HOST:$EXTERNAL_PATH/

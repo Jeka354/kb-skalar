@@ -1,30 +1,99 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+/* ============================================================
+   Брендовые токены «База знаний МХД.О» — Скала^р
+   Палитра: брендбук «для внешнего использования» (осн.: #002346,
+   #00BEC8, #FFFFFF; доп.: #0082B4, #8CA0B4, #464F5A, #D27D50).
+   Шрифт (внешние материалы по брендбуку): Arial Bold / Regular.
+   Правила: dev/brand/BRAND-NOTES.md. В статьях и компонентах
+   HEX не использовать — только токены --skr-* / --ifm-*.
+   ============================================================ */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  /* ── Фирменная палитра (не менять значения) ── */
+  --skr-white: #ffffff;       /* Белоснежный */
+  --skr-teal: #00bec8;        /* Инновационный бирюзовый — акценты */
+  --skr-pacific: #002346;     /* Тихоокеанский синий — бренд, тёмные плоскости */
+  --skr-lazur: #0082b4;       /* Темно-лазурный — интерактив на светлом */
+  --skr-steel: #8ca0b4;       /* Стальной — вторичный текст, границы */
+  --skr-graphite: #464f5a;    /* Графитовый — основной текст */
+  --skr-sand: #d27d50;        /* Песчаный — только в графиках/диаграммах */
+
+  /* Палитра для графиков и схем (доп. палитра брендбука) */
+  --skr-chart-1: #0082b4;
+  --skr-chart-2: #8ca0b4;
+  --skr-chart-3: #464f5a;
+  --skr-chart-4: #d27d50;
+
+  /* ── Привязка к теме Docusaurus (светлая) ── */
+  --ifm-color-primary: #0082b4;
+  --ifm-color-primary-dark: #00729b;
+  --ifm-color-primary-darker: #006b92;
+  --ifm-color-primary-darkest: #005878;
+  --ifm-color-primary-light: #1a9ac4;
+  --ifm-color-primary-lighter: #2aa4cc;
+  --ifm-color-primary-lightest: #4fb8d8;
+
+  --ifm-font-family-base: Arial, "Helvetica Neue", "Segoe UI", system-ui,
+    sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-weight-bold: 700;
+  --ifm-heading-color: #002346;
+  --ifm-font-color-base: #464f5a;
+  --ifm-footer-background-color: #002346;
+  --ifm-footer-title-color: #ffffff;
+  --ifm-footer-link-color: #cfd8e3;
+
+  /* Аскетичный дизайн: мягкие тени, умеренные скругления */
+  --ifm-card-border-radius: 8px;
+  --ifm-global-shadow-lw: 0 1px 4px rgba(0, 35, 70, 0.10);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+/* ── Тёмная тема: фон #002346, акценты бирюзовые ── */
+[data-theme="dark"] {
+  --ifm-background-color: #002346;
+  --ifm-background-surface-color: #062b52;
+  --ifm-font-color-base: #e6edf5;
+  --ifm-heading-color: #ffffff;
+  --ifm-color-primary: #00bec8;
+  --ifm-color-primary-dark: #00a5af;
+  --ifm-color-primary-darker: #009ca6;
+  --ifm-color-primary-darkest: #00828b;
+  --ifm-color-primary-light: #33ccf4;
+  --ifm-color-primary-lighter: #66d8f7;
+  --ifm-color-primary-lightest: #b3ecfb;
+  --ifm-navbar-background-color: #002346;
+  --ifm-footer-background-color: #062b52;
+}
+
+/* Шапка в светлой теме — белая, логотип navy-версия */
+[data-theme="light"] .navbar {
+  background: var(--skr-white);
+  box-shadow: 0 1px 0 rgba(0, 35, 70, 0.08);
+}
+
+/* Кнопка «Печать / PDF» на страницах статей — см. ТЗ п. «PDF/Word» */
+.article-print-btn {
+  margin-bottom: 1rem;
+}
+
+/* ── Печать: чистый лист для Ctrl+P / «Сохранить как PDF» ── */
+@media print {
+  .navbar, .sidebar, .theme-doc-toc-desktop, .pagination-nav,
+  .theme-edit-this-page, .footer, .article-print-btn {
+    display: none !important;
+  }
+  main.container {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body {
+    font-size: 11pt;
+    color: #000;
+  }
+  details {
+    display: block !important;
+  }
+  details > *:not(summary) {
+    display: block !important;
+  }
 }

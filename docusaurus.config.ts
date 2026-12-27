@@ -1,35 +1,20 @@
-import {themes as prismThemes} from 'prism-react-renderer';
+// Конфигурация «База знаний МХД.О» (Docusaurus 3, TypeScript).
+// Два docs-инстанса: «Инструкции» (машина МХД.О) и «Справочные сведения».
+// Новая машина позже = ещё один plugin-content-docs с новым id и path.
+// Правила изменения конфига: dev/rules/00-stack.md.
+
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
-
 const config: Config = {
-  title: 'My Site',
-  tagline: 'Dinosaurs are cool',
-  favicon: 'img/favicon.ico',
+  title: 'База знаний МХД.О',
+  tagline: 'Инструкции и справочные сведения по машине МХД.О',
+  favicon: 'img/favicon.ico', // TODO(review): добавить favicon со знаком (карет) от дизайнера
 
-  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
-  future: {
-    v4: true, // Improve compatibility with the upcoming Docusaurus v4
-  },
-
-  // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
+  // TODO(review): подставить домен внешнего контура при публикации
+  url: 'https://kb.example.com',
   baseUrl: '/',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
-
-  onBrokenLinks: 'throw',
-
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'ru',
     locales: ['ru'],
@@ -39,28 +24,8 @@ const config: Config = {
     [
       'classic',
       {
-        docs: {
-          sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        },
-        blog: {
-          showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-          // Useful options to enforce blogging best practices
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-        },
+        docs: false, // docs-инстансы подключаются отдельно, ниже
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -68,83 +33,106 @@ const config: Config = {
     ],
   ],
 
+  plugins: [
+    // ── Инструкции: машина МХД.О ──
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'mxd-o',
+        path: 'docs',
+        routeBasePath: 'mxd-o',
+        sidebarPath: './sidebars/mxd-o.ts',
+        editUrl:
+          'https://gitlab.example.com/skala-r/kb-mxd-o/-/edit/main/', // TODO(review): реальный репозиторий
+        includeCurrentVersion: true,
+        lastVersion: 'current',
+      },
+    ],
+    // ── Справочные сведения: глоссарий, ЧаВо ──
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'reference',
+        path: 'reference',
+        routeBasePath: 'reference',
+        sidebarPath: './sidebars/reference.ts',
+        editUrl:
+          'https://gitlab.example.com/skala-r/kb-mxd-o/-/edit/main/', // TODO(review)
+        includeCurrentVersion: true,
+      },
+    ],
+    // ── Офлайн-поиск с поддержкой русского (требование 3 из ТЗ) ──
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        language: ['ru', 'en'],
+        indexDocs: true,
+        indexBlog: false,
+        docsRouteBasePath: ['mxd-o', 'reference'],
+        docsPluginIdForPreferredVersion: 'mxd-o',
+        docsDir: ['docs', 'reference'],
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
+
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
     colorMode: {
+      defaultMode: 'light',
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'My Site',
+      title: 'База знаний МХД.О',
       logo: {
-        alt: 'My Site Logo',
-        src: 'img/logo.svg',
+        alt: 'Скала^р',
+        src: 'img/logo.svg', // светлая тема: тёмный текст + бирюзовый карет
+        srcDark: 'img/logo-white.png', // тёмная тема: белый текст + бирюзовый карет
+        width: 130, // не мельчить: см. охранное поле в dev/brand/BRAND-NOTES.md
+        height: 31,
       },
       items: [
+        {to: '/mxd-o', label: 'Инструкции', position: 'left'},
+        {to: '/reference', label: 'Справочные сведения', position: 'left'},
         {
-          type: 'docSidebar',
-          sidebarId: 'docsSidebar',
-          position: 'left',
-          label: 'Документация',
-        },
-        {to: '/blog', label: 'Blog', position: 'left'},
-        {
-          href: 'https://github.com/facebook/docusaurus',
-          label: 'GitHub',
+          href: 'https://www.skala-r.ru/',
+          label: 'skala-r.ru',
           position: 'right',
         },
       ],
     },
     footer: {
       style: 'dark',
+      logo: {
+        alt: 'Скала^р',
+        src: 'img/logo-white.png',
+        width: 120,
+      },
+      copyright: `© ${new Date().getFullYear()} Скала^р. Информация для пользователей машины МХД.О.`,
       links: [
         {
-          title: 'Docs',
+          title: 'База знаний',
           items: [
-            {
-              label: 'Документация',
-              to: '/docs/onboarding',
-            },
+            {to: '/mxd-o', label: 'Инструкции'},
+            {to: '/reference', label: 'Справочные сведения'},
           ],
         },
         {
-          title: 'Community',
+          title: 'Контакты',
           items: [
             {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+              href: 'https://www.skala-r.ru/',
+              label: 'www.skala-r.ru',
             },
             {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
-            },
-            {
-              label: 'X',
-              href: 'https://x.com/docusaurus',
-            },
-          ],
-        },
-        {
-          title: 'More',
-          items: [
-            {
-              label: 'Blog',
-              to: '/blog',
-            },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: 'mailto:info@skala-r.ru', // TODO(review): сверить контакт
+              label: 'info@skala-r.ru',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
     },
-    prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
-    },
-  } satisfies Preset.ThemeConfig,
+  },
 };
 
 export default config;
