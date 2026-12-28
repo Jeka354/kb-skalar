@@ -86,8 +86,7 @@ const config: Config = {
       title: 'База знаний МХД.О',
       logo: {
         alt: 'Скала^р',
-        src: 'img/logo.svg', // светлая тема: тёмный текст + бирюзовый карет
-        srcDark: 'img/logo-white.png', // тёмная тема: белый текст + бирюзовый карет
+        src: 'img/logo-navy.png', // светлая тема; для тёмной темы логотип подменяется в custom.css
         width: 130, // не мельчить: см. охранное поле в dev/brand/BRAND-NOTES.md
         height: 31,
       },

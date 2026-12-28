@@ -70,6 +70,22 @@
   box-shadow: 0 1px 0 rgba(0, 35, 70, 0.08);
 }
 
+/* Логотип навбара: navy — светлая тема, white — тёмная.
+   Docusaurus не поддерживает srcDark у логотипа навбара,
+   поэтому подменяем картинку через CSS (svg-логотип не используем). */
+[data-theme="dark"] .navbar__logo img {
+  content: url("/img/logo-white.png");
+}
+
+/* Отступ надписи «База знаний» от картинки логотипа в шапке.
+   Дефолт Infima: .navbar__logo { margin-right: 0.5rem } (8px) —
+   надпись прилипала к лого. Увеличили на 20px → 28px.
+   Отступ всего блока (лого+надпись) от кнопок навигации не трогаем:
+   дефолт .navbar__brand { margin-right: 1rem } (16px). */
+.navbar__logo {
+  margin-right: calc(0.5rem + 20px);
+}
+
 /* Кнопка «Печать / PDF» на страницах статей — см. ТЗ п. «PDF/Word» */
 .article-print-btn {
   margin-bottom: 1rem;
