@@ -13,7 +13,18 @@ function focusNavbarSearch(): void {
   const input = document.querySelector<HTMLInputElement>(
     '.navbar__search input',
   );
-  input?.focus();
+  if (!input) {
+    return;
+  }
+  input.focus();
+  // Фокус уходит в поиск шапки — коротко подсвечиваем это поле
+  // (стиль .skr-search-flash в custom.css), чтобы пользователь
+  // видел, куда попал ввод, а не «пропажу» набранного текста.
+  const box = document.querySelector<HTMLElement>('.navbar__search');
+  if (box) {
+    box.classList.add('skr-search-flash');
+    window.setTimeout(() => box.classList.remove('skr-search-flash'), 1200);
+  }
 }
 
 function HomepageHero(): ReactNode {
