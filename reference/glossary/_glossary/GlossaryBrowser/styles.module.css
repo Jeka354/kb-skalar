@@ -1,0 +1,134 @@
+/* Интерактивный глоссарий: только токены из src/css/custom.css
+   (--skr-* / --ifm-*), произвольных цветов нет. */
+
+.root {
+  margin-top: 1rem;
+}
+
+.controls {
+  margin-bottom: 1rem;
+}
+
+.search {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--ifm-font-color-base);
+  background: var(--ifm-background-color);
+  border: 1px solid var(--skr-steel);
+  border-radius: var(--ifm-card-border-radius);
+}
+
+.search:focus {
+  outline: none;
+  border-color: var(--skr-lazur);
+  box-shadow: 0 0 0 3px var(--skr-teal-a20);
+}
+
+[data-theme='dark'] .search {
+  background: var(--ifm-background-surface-color);
+}
+
+.stats {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--skr-steel);
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+}
+
+.letterBtn {
+  min-width: 2rem;
+  padding: 0.15rem 0.5rem;
+  font: inherit;
+  color: var(--ifm-font-color-base);
+  background: transparent;
+  border: 1px solid var(--skr-steel);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.letterBtn:hover:not(:disabled) {
+  color: var(--skr-lazur);
+  border-color: var(--skr-lazur);
+}
+
+[data-theme='dark'] .letterBtn:hover:not(:disabled) {
+  color: var(--skr-teal);
+  border-color: var(--skr-teal);
+}
+
+.letterBtn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.section {
+  margin-top: 1.5rem;
+  /* чтобы заголовок секции не уходил под липкий навбар при переходе по букве */
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+.letterTitle {
+  margin-bottom: 0.75rem;
+}
+
+.card {
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+  background: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: var(--ifm-card-border-radius);
+}
+
+.termTitle {
+  margin: 0 0 0.15rem;
+  font-size: 1.05rem;
+  font-weight: var(--ifm-font-weight-bold);
+  color: var(--ifm-heading-color);
+}
+
+.termSubtitle {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--skr-steel);
+}
+
+.termText {
+  margin: 0.35rem 0;
+}
+
+.termList {
+  margin: 0.35rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.mark {
+  padding: 0 2px;
+  background: var(--skr-teal-a40);
+  color: inherit;
+  border-radius: 3px;
+}
+
+.empty {
+  margin-top: 1rem;
+  color: var(--skr-steel);
+}
+
+/* Печать: глоссарий — чистый словарь, без органов управления */
+@media print {
+  .controls {
+    display: none !important;
+  }
+
+  .card {
+    break-inside: avoid;
+  }
+}
