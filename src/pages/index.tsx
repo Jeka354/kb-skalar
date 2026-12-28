@@ -69,6 +69,9 @@ function MachineCard(): ReactNode {
             </Heading>
             <ul className={styles.machineLinkList}>
               <li>
+                <Link to="/mxd-o/arhitektura">Архитектура и устройство</Link>
+              </li>
+              <li>
                 <Link to="/mxd-o/base-diagnostika">Базовая диагностика</Link>
               </li>
               <li>

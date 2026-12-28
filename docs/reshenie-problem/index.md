@@ -1,7 +1,7 @@
 ---
 title: Решение проблем
 description: "Устранение неисправностей по симптомам: проверки, причины, действия."
-sidebar_position: 20
+sidebar_position: 30
 machine: mxd-o
 ---
 

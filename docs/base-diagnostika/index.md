@@ -1,7 +1,7 @@
 ---
 title: Базовая диагностика
 description: Регулярные проверки и диагностика компонентов машины МХД.О.
-sidebar_position: 10
+sidebar_position: 20
 machine: mxd-o
 ---
 
